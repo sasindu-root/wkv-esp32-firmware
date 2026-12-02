@@ -2,7 +2,7 @@
   "device_id": "WEG_U2",
   "version": "1.0.3",
   "url": "https://raw.githubusercontent.com/sasindu-root/wkv-esp32-firmware/main/devices/WEG_U2/releases/WEG_U2_1_0_3.ino.bin",
-  "sha256": "70b380cc9d4aa50dec90b904a3235d4256d627f8a275b1c2e055cfa471a80273",
+  "sha256": "1f3e0f05989608e6f78e6fc67d536867c3a011947fd0f11b72ed821f5bdfa327",
   "release_notes": "WEG_U2 OTA release 1.0.3",
   "approved": true
 }
